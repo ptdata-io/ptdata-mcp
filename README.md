@@ -1,5 +1,7 @@
 # PtData MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ptdata-io-ptdata-mcp-77a4dadb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ptdata-io-ptdata-mcp-77a4dadb)
+
 **US company fundamentals as they were known on any past date.** PtData is a remote MCP server (and REST API) for point-in-time US equity data: fundamentals, survivorship-free index constituents, SEC filing metadata and earnings events. Every value carries the filing it came from and the date it became public.
 
 ```
